@@ -11135,54 +11135,412 @@
         "width": 1000,
         "height": 1500
     },
-    {"id": "bgback_pro_ad_001", "name": "Pro Ad 001 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_002", "name": "Pro Ad 002 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_003", "name": "Pro Ad 003 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_004", "name": "Pro Ad 004 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_005", "name": "Pro Ad 005 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_006", "name": "Pro Ad 006 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_007", "name": "Pro Ad 007 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_008", "name": "Pro Ad 008 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_009", "name": "Pro Ad 009 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_010", "name": "Pro Ad 010 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_011", "name": "Pro Ad 011 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_012", "name": "Pro Ad 012 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_013", "name": "Pro Ad 013 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_014", "name": "Pro Ad 014 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_015", "name": "Pro Ad 015 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_016", "name": "Pro Ad 016 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_017", "name": "Pro Ad 017 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_018", "name": "Pro Ad 018 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_019", "name": "Pro Ad 019 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_020", "name": "Pro Ad 020 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_021", "name": "Pro Ad 021 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_022", "name": "Pro Ad 022 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_023", "name": "Pro Ad 023 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_024", "name": "Pro Ad 024 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_025", "name": "Pro Ad 025 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_026", "name": "Pro Ad 026 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_027", "name": "Pro Ad 027 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_028", "name": "Pro Ad 028 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_029", "name": "Pro Ad 029 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_030", "name": "Pro Ad 030 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_031", "name": "Pro Ad 031 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_032", "name": "Pro Ad 032 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_033", "name": "Pro Ad 033 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_034", "name": "Pro Ad 034 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_035", "name": "Pro Ad 035 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_036", "name": "Pro Ad 036 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_037", "name": "Pro Ad 037 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_038", "name": "Pro Ad 038 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_039", "name": "Pro Ad 039 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_040", "name": "Pro Ad 040 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_041", "name": "Pro Ad 041 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_042", "name": "Pro Ad 042 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_043", "name": "Pro Ad 043 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_044", "name": "Pro Ad 044 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_045", "name": "Pro Ad 045 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_046", "name": "Pro Ad 046 — Digital Marketing", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_047", "name": "Pro Ad 047 — Social Media", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_048", "name": "Pro Ad 048 — Responsive Web", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_049", "name": "Pro Ad 049 — Remove Any", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080},
-{"id": "bgback_pro_ad_050", "name": "Pro Ad 050 — More Reach", "category": "ad-creator", "subCategory": "sub-fb-ads", "width": 1080, "height": 1080}
+    {
+        "id": "bgback_pro_ad_001",
+        "name": "Pro Ad 001 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_002",
+        "name": "Pro Ad 002 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_003",
+        "name": "Pro Ad 003 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_004",
+        "name": "Pro Ad 004 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_005",
+        "name": "Pro Ad 005 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_006",
+        "name": "Pro Ad 006 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_007",
+        "name": "Pro Ad 007 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_008",
+        "name": "Pro Ad 008 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_009",
+        "name": "Pro Ad 009 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_010",
+        "name": "Pro Ad 010 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_011",
+        "name": "Pro Ad 011 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_012",
+        "name": "Pro Ad 012 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_013",
+        "name": "Pro Ad 013 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_014",
+        "name": "Pro Ad 014 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_015",
+        "name": "Pro Ad 015 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_016",
+        "name": "Pro Ad 016 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_017",
+        "name": "Pro Ad 017 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_018",
+        "name": "Pro Ad 018 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_019",
+        "name": "Pro Ad 019 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_020",
+        "name": "Pro Ad 020 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_021",
+        "name": "Pro Ad 021 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_022",
+        "name": "Pro Ad 022 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_023",
+        "name": "Pro Ad 023 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_024",
+        "name": "Pro Ad 024 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_025",
+        "name": "Pro Ad 025 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_026",
+        "name": "Pro Ad 026 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_027",
+        "name": "Pro Ad 027 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_028",
+        "name": "Pro Ad 028 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_029",
+        "name": "Pro Ad 029 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_030",
+        "name": "Pro Ad 030 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_031",
+        "name": "Pro Ad 031 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_032",
+        "name": "Pro Ad 032 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_033",
+        "name": "Pro Ad 033 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_034",
+        "name": "Pro Ad 034 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_035",
+        "name": "Pro Ad 035 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_036",
+        "name": "Pro Ad 036 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_037",
+        "name": "Pro Ad 037 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_038",
+        "name": "Pro Ad 038 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_039",
+        "name": "Pro Ad 039 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_040",
+        "name": "Pro Ad 040 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_041",
+        "name": "Pro Ad 041 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_042",
+        "name": "Pro Ad 042 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_043",
+        "name": "Pro Ad 043 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_044",
+        "name": "Pro Ad 044 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_045",
+        "name": "Pro Ad 045 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_046",
+        "name": "Pro Ad 046 — Digital Marketing",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_047",
+        "name": "Pro Ad 047 — Social Media",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_048",
+        "name": "Pro Ad 048 — Responsive Web",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_049",
+        "name": "Pro Ad 049 — Remove Any",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_ad_050",
+        "name": "Pro Ad 050 — More Reach",
+        "category": "ad-creator",
+        "subCategory": "sub-fb-ads",
+        "width": 1080,
+        "height": 1080
+    },
+    {
+        "id": "bgback_pro_pin_048",
+        "name": "Pro Pin 048 — Remove Any",
+        "category": "pinterest",
+        "subCategory": "pinterest",
+        "width": 1000,
+        "height": 1500
+    }
 ]
